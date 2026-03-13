@@ -1,0 +1,15 @@
+{
+  "name": "ctp500-printer-server",
+  "version": "1.0.0",
+  "description": "BLE HTTP API server for Core Innovations CTP-500 thermal printer",
+  "main": "printer.js",
+  "scripts": {
+    "start": "node printer.js",
+    "start:pi": "sudo node printer.js"
+  },
+  "dependencies": {
+    "@stoprocent/noble": "^1.3.0",
+    "formidable": "^3.5.1",
+    "jimp": "^0.22.12"
+  }
+}
