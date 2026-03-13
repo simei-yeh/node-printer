@@ -1,8 +1,9 @@
-// Node printer for CTP500
+# CTP500 Node Printer
 
-/* to run:
-1. install node packages `npm install`
-2. start server `sudo node printer.js`. will autoconnect to printer via BLE
-3. to print, send `POST` request to `localhost:3000/print` with image file
-4. for a dry run (which will list details and not print) send `POST` request to `/dryrun`
-*/
+## Setup
+1. Install node packages: `npm install`
+2. Start server: `sudo node printer.js` — will autoconnect to printer via BLE
+
+## Usage
+- **Print:** `POST localhost:3000/print` with image file
+- **Dry run:** `POST localhost:3000/dryrun` — lists details without printing
